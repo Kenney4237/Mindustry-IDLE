@@ -1,0 +1,136 @@
+.onload {
+    background-color: #000000AA;
+    background-image: url(images/bg.png);
+    background-blend-mode: darken;
+    background-size: cover;
+}
+
+.start{
+    background-color: #888888;
+    background-image: none;
+}
+
+.menu{
+    color:white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    text-align: center;
+    font-size: 100px;
+    font-family: sans-serif;
+    margin-top: 30px;
+}
+
+.tbutton {
+    color: white;
+    background-color: #555555;
+    padding: 10px 70px;
+    font-size: 30px;
+    font-family: sans-serif;
+    border-style: solid;
+    border-width: 5px;
+    border-color: gray;
+    border-radius: 5px
+}
+
+.tbutton:hover {
+    background-color: #777777;
+}
+
+.text {
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-size: 12px;
+}
+
+.hidden {
+    display: none !important;
+    pointer-events: none;
+    user-select: none;
+}
+
+.UserMine{
+    display: flex;
+    color:white;
+    position:absolute;
+    left: 50%;
+    top: 100px;
+    transform: translate(-50%, 100%);
+    gap:20px;
+}
+
+.copperMine{
+    color: white;
+    background-color: #b87333;
+    padding: 10px 10px;
+    font-size: 30px;
+    font-family: sans-serif;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #a86022;
+    border-radius: 5px;
+}
+
+.copperMine:hover {
+    background-color: #d48855;
+}
+
+.leadMine{
+    color: white;
+    background-color: #504e72;
+    padding: 10px 10px;
+    font-size: 30px;
+    font-family: sans-serif;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #2e334d;
+    border-radius: 5px;
+}
+
+.leadMine:hover {
+    background-color: #6c6a9b;
+}
+
+.resources{
+    display: inline-block;
+    padding: 0px 10px;
+    background-color: #000000;
+    color:white;
+    size: 30px;
+    font-family: sans-serif;
+    border: #7c7000 solid 5px;
+    border-radius: 5px;
+
+    transform: translate(0%, 10%);
+}
+
+.tabTitles{
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translate(-50%, 0%);
+    color: white;
+    padding: 10px 30%;
+    font-size: 30px;
+    font-family: sans-serif;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #000000;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+.miningTitle{
+    background-image: url(images/miningbg.png);
+    background-size: cover;
+    background-color: #00000055;
+    background-blend-mode: darken;
+}
+
+.coreTitle{
+    background-color: #e6d818;
+    color: black;
+}
